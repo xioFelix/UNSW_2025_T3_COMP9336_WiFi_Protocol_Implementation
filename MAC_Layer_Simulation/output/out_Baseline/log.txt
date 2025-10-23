@@ -1,0 +1,1242 @@
+=== Timing (slots & us) ===
+Slot=9us | SIFS=2(18.00us) | DIFS=4(36.00us)
+RTS=6(54.00us) | CTS=5(45.00us) | ACK=5(45.00us)
+
+=== Per-STA payload & DATA ===
+A: MTU=200B, PSDU=240B, DATA=15 slots (135.00us)
+B: MTU=200B, PSDU=240B, DATA=15 slots (135.00us)
+
+==== slot 0 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 1 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 2 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 3 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 3: A bo=5
+DIFS ok at 3: B bo=14
+ONAIR: none
+==== slot 4 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 4: A bo=4
+DIFS ok at 4: B bo=13
+ONAIR: none
+==== slot 5 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 5: A bo=3
+DIFS ok at 5: B bo=12
+ONAIR: none
+==== slot 6 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 6: A bo=2
+DIFS ok at 6: B bo=11
+ONAIR: none
+==== slot 7 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 7: A bo=1
+DIFS ok at 7: B bo=10
+ONAIR: none
+==== slot 8 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 8: A bo=0
+DIFS ok at 8: B bo=9
+SCHED: A RTS at 9
+ONAIR: none
+==== slot 9 ====
+TX_START A->C RTS [9,15)
+SET: wait_cts_until for A = 22
+SENSE A: BUSY (self TX)
+SENSE B: BUSY (p=1.00)
+NAV[B] set to 46 by RTS A->C (sense+decode ok)
+ONAIR: A->C RTS [9,15)
+==== slot 10 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C RTS [9,15)
+==== slot 11 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C RTS [9,15)
+==== slot 12 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C RTS [9,15)
+==== slot 13 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C RTS [9,15)
+==== slot 14 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C RTS [9,15)
+==== slot 15 ====
+SCHED: CTS at 17 (RTS ok A->C)
+END: A->C RTS success
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: none
+==== slot 16 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: none
+==== slot 17 ====
+SIFS satisfied at slot 17
+TX_START C->A CTS [17,22)
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: C->A CTS [17,22)
+==== slot 18 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: C->A CTS [17,22)
+==== slot 19 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: C->A CTS [17,22)
+==== slot 20 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: C->A CTS [17,22)
+==== slot 21 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: C->A CTS [17,22)
+==== slot 22 ====
+SCHED: DATA at slot 24 (A->C) len=15
+CLR: wait_cts_until for A at slot 22 (CTS ok)
+END: C->A CTS success
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: none
+==== slot 23 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: none
+==== slot 24 ====
+SIFS satisfied at slot 24
+TX_START A->C DATA [24,39)
+SET: wait_ack_until for A = 46
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 25 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 26 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 27 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 28 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 29 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 30 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 31 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 32 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 33 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 34 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 35 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 36 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 37 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 38 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: A->C DATA [24,39)
+==== slot 39 ====
+SCHED: ACK at 41 (C->A)
+END: A->C DATA success
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: none
+==== slot 40 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: none
+==== slot 41 ====
+SIFS satisfied at slot 41
+TX_START C->A ACK [41,46)
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: C->A ACK [41,46)
+==== slot 42 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: C->A ACK [41,46)
+==== slot 43 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: C->A ACK [41,46)
+==== slot 44 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: C->A ACK [41,46)
+==== slot 45 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 46)
+ONAIR: C->A ACK [41,46)
+==== slot 46 ====
+DELIVER: MSDU from A ok (200B)
+CLR: wait_ack_until for A at slot 46 (ACK ok)
+A: prepare next packet (1/3 done), new bo=10
+END: C->A ACK success
+SENSE A: IDLE (clean)
+NAV cleared for B at slot 46 -> reset idle_run_slots
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 47 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 48 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 49 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 49: A bo=9
+DIFS ok at 49: B bo=8
+ONAIR: none
+==== slot 50 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 50: A bo=8
+DIFS ok at 50: B bo=7
+ONAIR: none
+==== slot 51 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 51: A bo=7
+DIFS ok at 51: B bo=6
+ONAIR: none
+==== slot 52 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 52: A bo=6
+DIFS ok at 52: B bo=5
+ONAIR: none
+==== slot 53 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 53: A bo=5
+DIFS ok at 53: B bo=4
+ONAIR: none
+==== slot 54 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 54: A bo=4
+DIFS ok at 54: B bo=3
+ONAIR: none
+==== slot 55 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 55: A bo=3
+DIFS ok at 55: B bo=2
+ONAIR: none
+==== slot 56 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 56: A bo=2
+DIFS ok at 56: B bo=1
+ONAIR: none
+==== slot 57 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 57: A bo=1
+DIFS ok at 57: B bo=0
+SCHED: B RTS at 58
+ONAIR: none
+==== slot 58 ====
+TX_START B->C RTS [58,64)
+SET: wait_cts_until for B = 71
+SENSE A: BUSY (p=1.00)
+SENSE B: BUSY (self TX)
+NAV[A] set to 95 by RTS B->C (sense+decode ok)
+ONAIR: B->C RTS [58,64)
+==== slot 59 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [58,64)
+==== slot 60 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [58,64)
+==== slot 61 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [58,64)
+==== slot 62 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [58,64)
+==== slot 63 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [58,64)
+==== slot 64 ====
+SCHED: CTS at 66 (RTS ok B->C)
+END: B->C RTS success
+SENSE A: SKIP (under NAV until 95)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 65 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 66 ====
+SIFS satisfied at slot 66
+TX_START C->B CTS [66,71)
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [66,71)
+==== slot 67 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [66,71)
+==== slot 68 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [66,71)
+==== slot 69 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [66,71)
+==== slot 70 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [66,71)
+==== slot 71 ====
+SCHED: DATA at slot 73 (B->C) len=15
+CLR: wait_cts_until for B at slot 71 (CTS ok)
+END: C->B CTS success
+SENSE A: SKIP (under NAV until 95)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 72 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 73 ====
+SIFS satisfied at slot 73
+TX_START B->C DATA [73,88)
+SET: wait_ack_until for B = 95
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 74 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 75 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 76 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 77 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 78 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 79 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 80 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 81 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 82 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 83 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 84 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 85 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 86 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 87 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [73,88)
+==== slot 88 ====
+SCHED: ACK at 90 (C->B)
+END: B->C DATA success
+SENSE A: SKIP (under NAV until 95)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 89 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 90 ====
+SIFS satisfied at slot 90
+TX_START C->B ACK [90,95)
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [90,95)
+==== slot 91 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [90,95)
+==== slot 92 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [90,95)
+==== slot 93 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [90,95)
+==== slot 94 ====
+SENSE A: SKIP (under NAV until 95)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [90,95)
+==== slot 95 ====
+DELIVER: MSDU from B ok (200B)
+CLR: wait_ack_until for B at slot 95 (ACK ok)
+B: prepare next packet (1/3 done), new bo=3
+END: C->B ACK success
+NAV cleared for A at slot 95 -> reset idle_run_slots
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 96 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 97 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 98 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 98: A bo=0
+DIFS ok at 98: B bo=2
+SCHED: A RTS at 99
+ONAIR: none
+==== slot 99 ====
+TX_START A->C RTS [99,105)
+SET: wait_cts_until for A = 112
+SENSE A: BUSY (self TX)
+SENSE B: BUSY (p=1.00)
+NAV[B] set to 136 by RTS A->C (sense+decode ok)
+ONAIR: A->C RTS [99,105)
+==== slot 100 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C RTS [99,105)
+==== slot 101 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C RTS [99,105)
+==== slot 102 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C RTS [99,105)
+==== slot 103 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C RTS [99,105)
+==== slot 104 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C RTS [99,105)
+==== slot 105 ====
+SCHED: CTS at 107 (RTS ok A->C)
+END: A->C RTS success
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: none
+==== slot 106 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: none
+==== slot 107 ====
+SIFS satisfied at slot 107
+TX_START C->A CTS [107,112)
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: C->A CTS [107,112)
+==== slot 108 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: C->A CTS [107,112)
+==== slot 109 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: C->A CTS [107,112)
+==== slot 110 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: C->A CTS [107,112)
+==== slot 111 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: C->A CTS [107,112)
+==== slot 112 ====
+SCHED: DATA at slot 114 (A->C) len=15
+CLR: wait_cts_until for A at slot 112 (CTS ok)
+END: C->A CTS success
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: none
+==== slot 113 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: none
+==== slot 114 ====
+SIFS satisfied at slot 114
+TX_START A->C DATA [114,129)
+SET: wait_ack_until for A = 136
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 115 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 116 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 117 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 118 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 119 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 120 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 121 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 122 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 123 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 124 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 125 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 126 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 127 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 128 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: A->C DATA [114,129)
+==== slot 129 ====
+SCHED: ACK at 131 (C->A)
+END: A->C DATA success
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: none
+==== slot 130 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: none
+==== slot 131 ====
+SIFS satisfied at slot 131
+TX_START C->A ACK [131,136)
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: C->A ACK [131,136)
+==== slot 132 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: C->A ACK [131,136)
+==== slot 133 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: C->A ACK [131,136)
+==== slot 134 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: C->A ACK [131,136)
+==== slot 135 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (under NAV until 136)
+ONAIR: C->A ACK [131,136)
+==== slot 136 ====
+DELIVER: MSDU from A ok (200B)
+CLR: wait_ack_until for A at slot 136 (ACK ok)
+A: prepare next packet (2/3 done), new bo=5
+END: C->A ACK success
+SENSE A: IDLE (clean)
+NAV cleared for B at slot 136 -> reset idle_run_slots
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 137 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 138 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 139 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 139: A bo=4
+DIFS ok at 139: B bo=1
+ONAIR: none
+==== slot 140 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 140: A bo=3
+DIFS ok at 140: B bo=0
+SCHED: B RTS at 141
+ONAIR: none
+==== slot 141 ====
+TX_START B->C RTS [141,147)
+SET: wait_cts_until for B = 154
+SENSE A: BUSY (p=1.00)
+SENSE B: BUSY (self TX)
+NAV[A] set to 178 by RTS B->C (sense+decode ok)
+ONAIR: B->C RTS [141,147)
+==== slot 142 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [141,147)
+==== slot 143 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [141,147)
+==== slot 144 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [141,147)
+==== slot 145 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [141,147)
+==== slot 146 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [141,147)
+==== slot 147 ====
+SCHED: CTS at 149 (RTS ok B->C)
+END: B->C RTS success
+SENSE A: SKIP (under NAV until 178)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 148 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 149 ====
+SIFS satisfied at slot 149
+TX_START C->B CTS [149,154)
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [149,154)
+==== slot 150 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [149,154)
+==== slot 151 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [149,154)
+==== slot 152 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [149,154)
+==== slot 153 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [149,154)
+==== slot 154 ====
+SCHED: DATA at slot 156 (B->C) len=15
+CLR: wait_cts_until for B at slot 154 (CTS ok)
+END: C->B CTS success
+SENSE A: SKIP (under NAV until 178)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 155 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 156 ====
+SIFS satisfied at slot 156
+TX_START B->C DATA [156,171)
+SET: wait_ack_until for B = 178
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 157 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 158 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 159 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 160 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 161 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 162 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 163 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 164 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 165 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 166 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 167 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 168 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 169 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 170 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [156,171)
+==== slot 171 ====
+SCHED: ACK at 173 (C->B)
+END: B->C DATA success
+SENSE A: SKIP (under NAV until 178)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 172 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 173 ====
+SIFS satisfied at slot 173
+TX_START C->B ACK [173,178)
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [173,178)
+==== slot 174 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [173,178)
+==== slot 175 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [173,178)
+==== slot 176 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [173,178)
+==== slot 177 ====
+SENSE A: SKIP (under NAV until 178)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [173,178)
+==== slot 178 ====
+DELIVER: MSDU from B ok (200B)
+CLR: wait_ack_until for B at slot 178 (ACK ok)
+B: prepare next packet (2/3 done), new bo=1
+END: C->B ACK success
+NAV cleared for A at slot 178 -> reset idle_run_slots
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 179 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 180 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 181 ====
+SENSE A: IDLE (clean)
+SENSE B: IDLE (clean)
+DIFS ok at 181: A bo=2
+DIFS ok at 181: B bo=0
+SCHED: B RTS at 182
+ONAIR: none
+==== slot 182 ====
+TX_START B->C RTS [182,188)
+SET: wait_cts_until for B = 195
+SENSE A: BUSY (p=1.00)
+SENSE B: BUSY (self TX)
+NAV[A] set to 219 by RTS B->C (sense+decode ok)
+ONAIR: B->C RTS [182,188)
+==== slot 183 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [182,188)
+==== slot 184 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [182,188)
+==== slot 185 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [182,188)
+==== slot 186 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [182,188)
+==== slot 187 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C RTS [182,188)
+==== slot 188 ====
+SCHED: CTS at 190 (RTS ok B->C)
+END: B->C RTS success
+SENSE A: SKIP (under NAV until 219)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 189 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 190 ====
+SIFS satisfied at slot 190
+TX_START C->B CTS [190,195)
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [190,195)
+==== slot 191 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [190,195)
+==== slot 192 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [190,195)
+==== slot 193 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [190,195)
+==== slot 194 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B CTS [190,195)
+==== slot 195 ====
+SCHED: DATA at slot 197 (B->C) len=15
+CLR: wait_cts_until for B at slot 195 (CTS ok)
+END: C->B CTS success
+SENSE A: SKIP (under NAV until 219)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 196 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 197 ====
+SIFS satisfied at slot 197
+TX_START B->C DATA [197,212)
+SET: wait_ack_until for B = 219
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 198 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 199 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 200 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 201 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 202 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 203 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 204 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 205 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 206 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 207 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 208 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 209 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 210 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 211 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (self TX)
+ONAIR: B->C DATA [197,212)
+==== slot 212 ====
+SCHED: ACK at 214 (C->B)
+END: B->C DATA success
+SENSE A: SKIP (under NAV until 219)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 213 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: IDLE (clean)
+ONAIR: none
+==== slot 214 ====
+SIFS satisfied at slot 214
+TX_START C->B ACK [214,219)
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [214,219)
+==== slot 215 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [214,219)
+==== slot 216 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [214,219)
+==== slot 217 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [214,219)
+==== slot 218 ====
+SENSE A: SKIP (under NAV until 219)
+SENSE B: BUSY (addressed to me)
+ONAIR: C->B ACK [214,219)
+==== slot 219 ====
+DELIVER: MSDU from B ok (200B)
+CLR: wait_ack_until for B at slot 219 (ACK ok)
+B finished all 3 packets
+END: C->B ACK success
+NAV cleared for A at slot 219 -> reset idle_run_slots
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+ONAIR: none
+==== slot 220 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+ONAIR: none
+==== slot 221 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+ONAIR: none
+==== slot 222 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+DIFS ok at 222: A bo=1
+ONAIR: none
+==== slot 223 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+DIFS ok at 223: A bo=0
+SCHED: A RTS at 224
+ONAIR: none
+==== slot 224 ====
+TX_START A->C RTS [224,230)
+SET: wait_cts_until for A = 237
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C RTS [224,230)
+==== slot 225 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C RTS [224,230)
+==== slot 226 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C RTS [224,230)
+==== slot 227 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C RTS [224,230)
+==== slot 228 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C RTS [224,230)
+==== slot 229 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C RTS [224,230)
+==== slot 230 ====
+SCHED: CTS at 232 (RTS ok A->C)
+END: A->C RTS success
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+ONAIR: none
+==== slot 231 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+ONAIR: none
+==== slot 232 ====
+SIFS satisfied at slot 232
+TX_START C->A CTS [232,237)
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (finished)
+ONAIR: C->A CTS [232,237)
+==== slot 233 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (finished)
+ONAIR: C->A CTS [232,237)
+==== slot 234 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (finished)
+ONAIR: C->A CTS [232,237)
+==== slot 235 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (finished)
+ONAIR: C->A CTS [232,237)
+==== slot 236 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (finished)
+ONAIR: C->A CTS [232,237)
+==== slot 237 ====
+SCHED: DATA at slot 239 (A->C) len=15
+CLR: wait_cts_until for A at slot 237 (CTS ok)
+END: C->A CTS success
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+ONAIR: none
+==== slot 238 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+ONAIR: none
+==== slot 239 ====
+SIFS satisfied at slot 239
+TX_START A->C DATA [239,254)
+SET: wait_ack_until for A = 261
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 240 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 241 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 242 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 243 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 244 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 245 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 246 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 247 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 248 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 249 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 250 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 251 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 252 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 253 ====
+SENSE A: BUSY (self TX)
+SENSE B: SKIP (finished)
+ONAIR: A->C DATA [239,254)
+==== slot 254 ====
+SCHED: ACK at 256 (C->A)
+END: A->C DATA success
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+ONAIR: none
+==== slot 255 ====
+SENSE A: IDLE (clean)
+SENSE B: SKIP (finished)
+ONAIR: none
+==== slot 256 ====
+SIFS satisfied at slot 256
+TX_START C->A ACK [256,261)
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (finished)
+ONAIR: C->A ACK [256,261)
+==== slot 257 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (finished)
+ONAIR: C->A ACK [256,261)
+==== slot 258 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (finished)
+ONAIR: C->A ACK [256,261)
+==== slot 259 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (finished)
+ONAIR: C->A ACK [256,261)
+==== slot 260 ====
+SENSE A: BUSY (addressed to me)
+SENSE B: SKIP (finished)
+ONAIR: C->A ACK [256,261)
+==== slot 261 ====
+DELIVER: MSDU from A ok (200B)
+CLR: wait_ack_until for A at slot 261 (ACK ok)
+A finished all 3 packets
+END: C->A ACK success
+SENSE A: SKIP (finished)
+SENSE B: SKIP (finished)
+ONAIR: none
+== Metrics ==
+Time: 2.358 ms | Goodput: 4071.2 kbps
+A bytes=600 | delay ms mean/med/p95=0.333/0.333/0.333
+B bytes=600 | delay ms mean/med/p95=0.333/0.333/0.333
+Busy=186 | Idle=76 | NAV(A)=111 | NAV(B)=74
+FalseIdle A/B=0/0 | FalseBusy A/B=18/12
+RTS tx=6 ok=6 col=0 | CTS tx=6 ok=6 col=0 | DATA tx=6 ok=6 col=0 | ACK tx=6 ok=6 col=0
+== Summary ==
+A=600 bytes (3 pkts ok), B=600 bytes (3 pkts ok)
+Total slots: 262

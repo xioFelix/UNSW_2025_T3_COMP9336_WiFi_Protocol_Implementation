@@ -1,0 +1,2 @@
+time_s,goodput_bps,A_bytes,B_bytes,busy_slots,idle_slots,navA,navB,falseIdleA,falseIdleB,falseBusyA,falseBusyB,rts_tx,rts_ok,rts_col,cts_tx,cts_ok,cts_col,data_tx,data_ok,data_col,ack_tx,ack_ok,ack_col,cts_to_A,cts_to_B,ack_to_A,ack_to_B,retries_A,retries_B,drops_A,drops_B,J_overlap,gpA_overlap_bps,gpB_overlap_bps
+0.002214,5058717.2538392,800,600,175,71,37,86,0,2,6,10,5,5,0,5,5,0,5,5,0,5,5,0,0,0,0,0,0,0,0,0,0.735294117647059,4904214.55938697,1226053.63984674

@@ -75,7 +75,10 @@ def plot_ber_vs_snr(snr_db_list, ber_list, labels, title="BER vs. SNR",
         color = colors[i % len(colors)]
         marker = markers[i % len(markers)]
 
-        plt.semilogy(snr_db, ber, marker=marker, linestyle='-',
+        # Clip BER to minimum value to avoid log(0) causing vertical lines
+        ber_clipped = np.maximum(ber, 1e-7)
+
+        plt.semilogy(snr_db, ber_clipped, marker=marker, linestyle='-',
                     linewidth=2, markersize=8, label=label, color=color)
 
     plt.xlabel('Average SNR (dB)', fontsize=12)
@@ -256,16 +259,34 @@ def plot_channel_model_comparison(distances, friis_pl, tworay_pl, save_path=None
     """
     plt.figure(figsize=(10, 7))
 
-    plt.plot(distances, friis_pl, 'b-', linewidth=2, marker='o',
-            markersize=6, label='Friis Free-Space')
-    plt.plot(distances, tworay_pl, 'r--', linewidth=2, marker='s',
-            markersize=6, label='Two-Ray Ground Reflection')
+    # Plot path loss curves with reduced marker density for clarity
+    marker_step = max(1, len(distances) // 20)  # Show ~20 markers
+    plt.plot(distances, friis_pl, 'b-', linewidth=2.5,
+            label='Friis Free-Space', zorder=2)
+    plt.plot(distances[::marker_step], friis_pl[::marker_step], 'bo',
+            markersize=4, zorder=3)
+
+    plt.plot(distances, tworay_pl, 'r--', linewidth=2.5,
+            label='Two-Ray Ground Reflection', zorder=2)
+    plt.plot(distances[::marker_step], tworay_pl[::marker_step], 'rs',
+            markersize=4, zorder=3)
+
+    # Calculate and mark critical distance (where Two-Ray transitions from Friis)
+    # For f=5.8GHz, h_t=h_r=1.5m: d_c = 4π*h_t*h_r/λ = 546m
+    frequency = 5.8e9  # Hz
+    wavelength = 3e8 / frequency
+    h_t = 1.5
+    h_r = 1.5
+    critical_distance = (4 * np.pi * h_t * h_r) / wavelength
+
+    plt.axvline(x=critical_distance, color='green', linestyle=':',
+                linewidth=2, label=f'Critical Distance ({critical_distance:.0f} m)', zorder=1)
 
     plt.xlabel('Distance (m)', fontsize=12)
     plt.ylabel('Path Loss (dB)', fontsize=12)
     plt.title('Path Loss: Friis vs Two-Ray Model', fontsize=14)
     plt.grid(True, alpha=0.3)
-    plt.legend(fontsize=11)
+    plt.legend(fontsize=11, loc='lower right')
 
     if save_path:
         plt.savefig(save_path, dpi=300, bbox_inches='tight')

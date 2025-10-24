@@ -1,0 +1,40 @@
+================================================================================
+WiFi PHY Layer Simulation - Summary Report
+================================================================================
+
+1. IMAGE TRANSMISSION RESULTS
+--------------------------------------------------------------------------------
+Test Image: (480, 640, 3)
+Total Bits: 7,372,800
+Modulation: QPSK
+
+Results at different distances:
+  Distance:   5 m | SNR:  -5.00 dB
+  Distance:  10 m | SNR:  -3.00 dB
+  Distance:  20 m | SNR:  -1.00 dB
+  Distance:  50 m | SNR:   1.00 dB
+
+2. BER vs SNR RESULTS
+--------------------------------------------------------------------------------
+BPSK    : Min BER = 0.00e+00
+QPSK    : Min BER = 0.00e+00
+8-PSK   : Min BER = 0.00e+00
+16-QAM  : Min BER = 0.00e+00
+
+3. ADAPTIVE MODULATION RESULTS
+--------------------------------------------------------------------------------
+Overall BER: 0.001180
+Schemes used: {'QPSK', 'BPSK', '16-QAM', '8-PSK'}
+
+Scheme usage:
+  QPSK    :   35 times ( 35.0%)
+  8-PSK   :   33 times ( 33.0%)
+  BPSK    :    4 times (  4.0%)
+  16-QAM  :   28 times ( 28.0%)
+
+================================================================================
+All results saved in: output/
+  - Figures: output/figures/
+  - Images: output/images/
+  - Data: output/data/
+================================================================================

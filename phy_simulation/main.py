@@ -63,7 +63,7 @@ def run_complete_simulation():
 
     # Test at different distances (different SNRs)
     print("\n1.2 Simulating transmission at different distances...")
-    distances = [5, 10, 20, 50]  # meters
+    distances = [10, 50, 100, 200]  # meters
     modulation_scheme = 'QPSK'
 
     received_image_paths = []
@@ -77,7 +77,7 @@ def run_complete_simulation():
             'modulation_scheme': modulation_scheme,
             'channel_model': 'friis',
             'distance': distance,
-            'tx_power_dbm': 20,
+            'tx_power_dbm': 0,
             'random_seed': 42
         }
 

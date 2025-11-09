@@ -24,7 +24,7 @@ QPSK    : Min BER = 0.00e+00
 3. ADAPTIVE MODULATION RESULTS
 --------------------------------------------------------------------------------
 Overall BER: 0.001180
-Schemes used: {'16-QAM', 'QPSK', '8-PSK', 'BPSK'}
+Schemes used: {'8-PSK', '16-QAM', 'BPSK', 'QPSK'}
 
 Scheme usage:
   QPSK    :   35 times ( 35.0%)

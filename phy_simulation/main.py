@@ -1,8 +1,3 @@
-"""
-Main Execution Script for PHY Layer Simulation
-Generates all required results and visualizations for the assignment
-"""
-
 import numpy as np
 import os
 import sys
@@ -22,13 +17,6 @@ from src.visualization import (plot_constellation_diagram, plot_ber_vs_snr,
 
 
 def run_complete_simulation():
-    """
-    Run complete PHY layer simulation and generate all required outputs
-    """
-    print("="*80)
-    print(" WiFi PHY Layer Simulation - Complete Execution")
-    print("="*80)
-
     # Create output directories
     output_base = 'output'
     fig_dir = os.path.join(output_base, 'figures')
@@ -38,12 +26,8 @@ def run_complete_simulation():
     for dir_path in [output_base, fig_dir, img_dir, data_dir]:
         os.makedirs(dir_path, exist_ok=True)
 
-    # =========================================================================
     # PART 1: Image Transmission with Different SNRs
-    # =========================================================================
-    print("\n" + "="*80)
     print("PART 1: Image Transmission Analysis")
-    print("="*80)
 
     # Create or use existing test image
     print("\n1.1 Preparing test image...")
@@ -105,12 +89,8 @@ def run_complete_simulation():
         save_path=os.path.join(fig_dir, 'image_comparison.png')
     )
 
-    # =========================================================================
     # PART 2: BER vs SNR Curves for Multiple Modulation Schemes
-    # =========================================================================
-    print("\n" + "="*80)
     print("PART 2: BER vs SNR Analysis")
-    print("="*80)
 
     schemes = ['BPSK', 'QPSK', '8-PSK', '16-QAM']
     snr_range = np.arange(-5, 26, 2)  # -5 to 25 dB
@@ -157,12 +137,8 @@ def run_complete_simulation():
     # Save data to file
     np.savez(os.path.join(data_dir, 'ber_snr_data.npz'), **snr_results)
 
-    # =========================================================================
     # PART 3: Constellation Diagrams
-    # =========================================================================
-    print("\n" + "="*80)
     print("PART 3: Constellation Diagrams")
-    print("="*80)
 
     test_snrs = [-5, 0, 5, 10, 15, 20]
 
@@ -204,14 +180,10 @@ def run_complete_simulation():
 
         print(f"    Saved constellation diagram")
 
-    # =========================================================================
     # PART 4: Channel Model Comparison
-    # =========================================================================
-    print("\n" + "="*80)
     print("PART 4: Channel Model Comparison (Friis vs Two-Ray)")
-    print("="*80)
 
-    distance_range = np.linspace(1, 1000, 1000)  # 1 to 1000 meters (shows critical distance)
+    distance_range = np.linspace(1, 1000, 1000)
     friis_pl_values = []
     tworay_pl_values = []
 
@@ -236,12 +208,8 @@ def run_complete_simulation():
 
     print("  Channel model comparison plot generated")
 
-    # =========================================================================
     # PART 5: Adaptive Modulation
-    # =========================================================================
-    print("\n" + "="*80)
     print("PART 5: Adaptive Modulation")
-    print("="*80)
 
     # Generate test data
     num_bits_adaptive = 50000
@@ -272,12 +240,8 @@ def run_complete_simulation():
              ber_history=adaptive_results['ber_history'],
              snr_sequence=adaptive_results['snr_sequence'])
 
-    # =========================================================================
     # PART 6: Generate Summary Report
-    # =========================================================================
-    print("\n" + "="*80)
     print("PART 6: Generating Summary Report")
-    print("="*80)
 
     summary_path = os.path.join(output_base, 'simulation_summary.txt')
     with open(summary_path, 'w') as f:
@@ -322,12 +286,7 @@ def run_complete_simulation():
 
     print(f"\nSummary report saved to: {summary_path}")
 
-    # =========================================================================
     # COMPLETION
-    # =========================================================================
-    print("\n" + "="*80)
-    print("SIMULATION COMPLETE!")
-    print("="*80)
     print(f"\nAll outputs saved to: {output_base}/")
     print(f"  Figures: {len(os.listdir(fig_dir))} files")
     print(f"  Images: {len(os.listdir(img_dir))} files")
@@ -336,7 +295,6 @@ def run_complete_simulation():
     for f in sorted(os.listdir(fig_dir)):
         print(f"  ✓ {f}")
 
-    print("\n" + "="*80)
 
     return {
         'output_dir': output_base,
@@ -351,6 +309,3 @@ if __name__ == "__main__":
 
     # Run complete simulation
     results = run_complete_simulation()
-
-    print("\nReady for report writing!")
-    print("Use the generated figures and data for your assignment report.")
